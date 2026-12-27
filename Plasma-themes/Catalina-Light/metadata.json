@@ -1,0 +1,19 @@
+{
+  "KPlugin" : {
+    "Authors": [
+      {
+        "Name": "hienlq16103",
+        "Email": "hienlq16103@gmail.com",
+      }
+    ],
+    "Name": "Catalina-Light",
+    "Description": "Plasma theme with appearance similar to macos catalina and mojave",
+    "Id": "Catalina-Light",
+    "Version": "6.0.0",
+    "Category": "",
+    "EnabledByDefault": true,
+    "License": "GPL3.0",
+    "Website": ""
+  }
+  "X-Plasma-API": "5.0"
+}
